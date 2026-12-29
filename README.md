@@ -1,19 +1,21 @@
 # Collin Robinson
 
+IT Support & Customer Experience Leader | Service Desk Operations | B.S. IT, Cybersecurity
+
 Lawrenceville, GA (Metro Atlanta)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/collin-robinson-15a38213b)
 
-IT support and customer experience professional seeking **IT Support**, **Service Desk**, **Technical Support**, **IT Operations management**, and **Customer Experience leadership** roles.
+I have spent 15+ years in tech support and customer-facing leadership, from Geek Squad and Apple remote support — hardware, software, networking, ticketing, and escalations — to leading large, high-volume teams at T-Mobile. I recently earned a B.S. in IT with a Cybersecurity specialization, summa cum laude, and I use AI tools day to day. I am now targeting IT support, service desk, and IT operations leadership, and this GitHub is where I build hands-on troubleshooting and security lab projects.
 
 ## What I do
 
-- Manage large teams in high-volume retail stores
-- Handle escalations and client follow-ups
-- Join retail pilot programs and initiative rollouts
-- Provide remote software and hardware support, including ticketing and escalation
-- Support software and hardware, networking equipment, and hardware upgrades
-- Build portfolio and lab projects for service-desk troubleshooting and cybersecurity fundamentals
+- Lead and coach large, high-volume teams so people and customers get steady support
+- Handle escalations and customer recovery with clear follow-through
+- Roll out pilots and new initiatives in live retail operations
+- Troubleshoot hardware, software, and networks from first contact through resolution
+- Build KPI dashboards in Power BI to keep performance visible
+- Keep learning in cybersecurity and cloud through hands-on lab work
 
 ## Experience
 
